@@ -3,4 +3,5 @@ _Text Pastry_ is a plugin for [Sublime Text 2 &amp; 3](http://www.sublimetext.co
 Ever wanted to paste five lines, a bunch of numbers or some words into five other locations at once? _Text Pastry_ can help you out!
 
 
-Check out the [examples](https://github.com/duydao/Text-Pastry/wiki/Examples)
+1. [Examples](https://github.com/duydao/Text-Pastry/wiki/Examples)
+1. [Settings](https://github.com/duydao/Text-Pastry/wiki/Settings)
