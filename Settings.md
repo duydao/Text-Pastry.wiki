@@ -1,4 +1,4 @@
-# Default settings #
+## Default settings ##
 
 The default TextPastry.sublime-settings can be found in the package directory:
 
