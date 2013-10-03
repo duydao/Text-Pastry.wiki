@@ -4,7 +4,7 @@ The default TextPastry.sublime-settings can be found in the package directory:
 
     Preferences -> Package Settings -> Text Pastry -> Settings - Default
     
-They look like this:
+Settings files use **JSON** as format and look like this:
 
 ```json
 {
@@ -22,5 +22,3 @@ Those settings can be changed, the best practice is to overwrite the values in t
 
 The initial file could be empty, so just copy the block from the default settings file into the user file and 
 adjust the values as you like.
-
-Note: Settings files use **JSON**.
