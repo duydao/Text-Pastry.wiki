@@ -22,5 +22,3 @@ Those settings can be changed. Best practice would be to overwrite the values in
 
 The initial file could be empty. In that case, we can copy the default settings into the user settings and 
 adjust the values as we like.
-
-Note: Settings files use **JSON**
