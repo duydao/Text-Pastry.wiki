@@ -16,7 +16,7 @@ They look like this:
 }
 ```
 
-Those settings can be changed, the best practice is to overwrite the values in the user specific settings file:
+Those settings can be changed. Best practice would be to overwrite the values in the user specific settings file:
 
     Preferences -> Package Settings -> Text Pastry -> Settings - User
 
