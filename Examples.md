@@ -118,7 +118,6 @@ This command will tell _Text Pastry_ to split up our clipboard data by using the
 ### Note ###
 
 Each line of the clipboard data will be stripped/trimmed,   so there won't be any leading spaces.
-
 The following list would therefore give us the same result when we use \p(\n) as command:
 
 Data without leading/trailing whitespace
