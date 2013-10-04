@@ -1,5 +1,3 @@
-## Table of contents ##
-
 1. [Using a text list](Examples#using-a-text-list)
 2. [Using the Clipboard](Examples#using-the-clipboard)
 3. [Clipboard Data v2](Examples#clipboard-data-v2)
