@@ -5,7 +5,7 @@
 5. [From 1000 to 1300](Examples#from-1000-to-1300)
 6. [From 100 to 50](Examples#from-100-to-50)
 7. [Insert Nums Syntax](Examples#insert-nums-syntax)
-8. [Insert Nums Syntax v2](Examples#insert-nums-syntax-v2)
+8. [Insert Nums Syntax - Example 2](Examples#insert-nums-syntax---example-2)
 
 ## Using a text list ##
 
