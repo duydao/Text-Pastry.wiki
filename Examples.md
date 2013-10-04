@@ -1,13 +1,13 @@
 ## Table of contents ##
 
-1. [Using a text list](Examples/#using-a-text-list)
-2. [Using the Clipboard](#using-the-clipboard)
-3. [Clipboard Data v2](#clipboard-data-v2)
-4. [From 1 to 3](#from-1-to-3)
-5. [From 1000 to 1300](#from-1000-to-1300)
-6. [From 100 to 50](#from-100-to-50)
-7. [Insert Nums Syntax](#insert-nums-syntax)
-8. [Insert Nums Syntax v2](#insert-nums-syntax-v2)
+1. [Using a text list](Examples#using-a-text-list)
+2. [Using the Clipboard](https://github.com/duydao/Text-Pastry/wiki/Examples#using-the-clipboard)
+3. [Clipboard Data v2](https://github.com/duydao/Text-Pastry/wiki/Examples#clipboard-data-v2)
+4. [From 1 to 3](https://github.com/duydao/Text-Pastry/wiki/Examples#from-1-to-3)
+5. [From 1000 to 1300](https://github.com/duydao/Text-Pastry/wiki/Examples#from-1000-to-1300)
+6. [From 100 to 50](https://github.com/duydao/Text-Pastry/wiki/Examples#from-100-to-50)
+7. [Insert Nums Syntax](https://github.com/duydao/Text-Pastry/wiki/Examples#insert-nums-syntax)
+8. [Insert Nums Syntax v2](https://github.com/duydao/Text-Pastry/wiki/Examples#insert-nums-syntax-v2)
 
 Assuming we have selected every ocurence of `null` and _Text Pastry_ was called by pressing **CMD + ALT + N**:
 
