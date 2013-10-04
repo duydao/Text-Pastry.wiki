@@ -1,6 +1,6 @@
 ## Table of contents ##
 
-1. [Using a text list](.#using-a-text-list)
+1. [Using a text list](Examples/#using-a-text-list)
 2. [Using the Clipboard](#using-the-clipboard)
 3. [Clipboard Data v2](#clipboard-data-v2)
 4. [From 1 to 3](#from-1-to-3)
