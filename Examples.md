@@ -1,13 +1,13 @@
 ## TOC ##
 
-1. Using a text list 
-2. Using the Clipboard 
-3. Clipboard Data v2 
-4. From 1 to 3 
-5. From 1000 to 1300 
-6. From 100 to 50 
-7. Insert Nums Syntax 
-8. Insert Nums Syntax v2 
+1. [Using a text list](#)
+2. [Using the Clipboard](#)
+3. [Clipboard Data v2](#)
+4. [From 1 to 3](#)
+5. [From 1000 to 1300](#)
+6. [From 100 to 50](#)
+7. [Insert Nums Syntax](#)
+8. [Insert Nums Syntax v2(#)
 
 Assuming we have selected every ocurence of `null` and _Text Pastry_ was called by pressing **CMD + ALT + N**:
 
