@@ -1,6 +1,6 @@
 1. [Using a text list](Examples#using-a-text-list)
 2. [Using the Clipboard](Examples#using-the-clipboard)
-3. [Clipboard Data - Example 2](Examples#clipboard-data----example-2)
+3. [Clipboard Data - Example 2](Examples#clipboard-data---example-2)
 4. [From 1 to 3](Examples#from-1-to-3)
 5. [From 1000 to 1300](Examples#from-1000-to-1300)
 6. [From 100 to 50](Examples#from-100-to-50)
