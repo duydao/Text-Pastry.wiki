@@ -7,9 +7,9 @@
 7. [Insert Nums Syntax](Examples#insert-nums-syntax)
 8. [Insert Nums Syntax v2](Examples#insert-nums-syntax-v2)
 
-Assuming we have selected every ocurence of `null` and _Text Pastry_ was called by pressing **CMD + ALT + N**:
-
 ## Using a text list ##
+
+Assuming we have selected every ocurence of `null` and _Text Pastry_ was called by pressing **CMD + ALT + N**:
 
 Enter a list of words, separated by one space, into the command line:
 
