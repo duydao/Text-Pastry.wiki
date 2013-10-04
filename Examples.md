@@ -204,6 +204,8 @@ You can also use negative numbers to create a negative sequence:
 
 ## Insert Nums Syntax ##
 
+_Text Pastry_ supports the [Insert Nums](https://github.com/jbrooksuk/InsertNums/) syntax:
+
 	1 100 1
 
 ### Text ###
