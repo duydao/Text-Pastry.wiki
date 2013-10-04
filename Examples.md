@@ -129,7 +129,7 @@ Data without leading/trailing whitespace
 	P
 	A
 
-Data with leading whitespace:
+is equal to data with leading whitespace:
 
 	INPUT
 		SELECT
