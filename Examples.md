@@ -226,7 +226,7 @@ _Text Pastry_ supports the [Insert Nums](https://github.com/jbrooksuk/InsertNums
 	var e = 401;
 	var f = 501;
 
-## Insert Nums Syntax v2 ##
+## Insert Nums Syntax - Example 2 ##
 
 	1 1 3
 
