@@ -11,7 +11,7 @@
 
 Assuming we have selected every ocurence of `null` and _Text Pastry_ was called by pressing **CMD + ALT + N**:
 
-### Using a text list ### <a id="p1"></a>
+### Using a text list ###
 
 Enter a list of words, separated by one space, into the command line:
 
