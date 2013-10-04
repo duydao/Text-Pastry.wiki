@@ -33,8 +33,6 @@ Enter a list of words, separated by one space, into the command line:
 	var e = document.getElementsByTagName('P');
 	var f = document.getElementsByTagName('A');
 
-***
-
 ##Using the Clipboard##
 
 The same as above, but this time we copy the list of words into our clipboard:
@@ -77,8 +75,6 @@ If we copy following list, we will get the same result:
 	DIV
 	P
 	A
-
-***
 
 ## Clipboard Data v2 ##
 
@@ -147,8 +143,6 @@ We can change this behaviour in the **&lt;Packages&gt;/Text Pastry/TextPastry.su
 
 	"clipboard_strip_newline": false
 
-***
-
 ## From 1 to 3 ##
 
 Start at 1, adding 1 for each selection:
@@ -167,8 +161,6 @@ Start at 1, adding 1 for each selection:
 	var b = 2;
 	var c = 3;
 
-***
-
 ## From 1000 to 1300 ##
 
 Start at 1000, adding 100 for each selection:
@@ -186,8 +178,6 @@ Start at 1000, adding 100 for each selection:
 	var a = 1000;
 	var b = 1100;
 	var c = 1200;
-
-***
 
 ## From 100 to 50 ##
 
@@ -213,8 +203,6 @@ You can also use negative numbers to create a negative sequence:
 	var e = 60;
 	var f = 50;
 
-***
-
 ## Insert Nums Syntax ##
 
 	1 100 1
@@ -236,8 +224,6 @@ You can also use negative numbers to create a negative sequence:
 	var d = 301;
 	var e = 401;
 	var f = 501;
-
-***
 
 ## Insert Nums Syntax v2 ##
 
