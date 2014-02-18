@@ -51,12 +51,14 @@ Enable the history. We can access the History by calling the Text Pastry Menu:
 
 <table>
 <tr>
-	<th>Shortcut</th>
-	<th>Action</th>
+    <td>&nbsp;</td>
+    <td>Mac</td>
+    <td>Windows / Linux</td>
 </tr>
 <tr>
-	<td><strong>CMD + ALT + T</strong></td>
-	<td>Show Text Pastry Menu</td>
+    <td>Text Pastry Menu</td>
+    <td><strong>CMD + ALT + T</strong></td>
+    <td><strong>CTRL + ALT + T</strong></td>
 </tr>
 </table>
 
