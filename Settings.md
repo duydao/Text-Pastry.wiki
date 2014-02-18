@@ -8,11 +8,11 @@ Settings files use **JSON** as format, the default settings file looks like this
 
 ```
 {
-	"clipboard_strip_newline": true,
-	"repeat_words": false,
-	"repeat_clipboard": false,
-	"history_enabled": true,
-	"keep_selection": false
+    "clipboard_strip_newline": true,
+    "repeat_words": false,
+    "repeat_clipboard": false,
+    "history_enabled": true,
+    "keep_selection": false
 }
 ```
 
@@ -22,6 +22,20 @@ You can access your personal settings for _Text Pastry_ here:
 
 Please place the key/value pairs you want to override into your personal settings, e.g.
 
+```
 {
-	"keep_selection": true
+    "keep_selection": true
 }
+```
+
+## Descriptions ##
+
+``clipboard_strip_newline``
+
+`` repeat_words ``
+
+`` repeat_clipboard ``
+
+`` history_enabled ``
+
+`` keep_selection ``
