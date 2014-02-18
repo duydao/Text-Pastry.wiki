@@ -28,7 +28,7 @@ Please place the key/value pairs you want to override into your personal setting
 }
 ```
 
-## Descriptions ##
+## Settings - Description ##
 
 ``clipboard_strip_newline``
 
