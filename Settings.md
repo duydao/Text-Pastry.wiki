@@ -10,7 +10,6 @@ Settings files use **JSON** as format, the default settings file looks like this
 {
     "clipboard_strip_newline": true,
     "repeat_words": false,
-    "repeat_clipboard": false,
     "history_enabled": true,
     "keep_selection": false
 }
@@ -32,10 +31,21 @@ Please place the key/value pairs you want to override into your personal setting
 
 ``clipboard_strip_newline``
 
-`` repeat_words ``
+Removes whitespaces before insert, the default value is ``true``
 
-`` repeat_clipboard ``
+``repeat_words``
+
+if list of words is smaller then the number of selections, _Text Pastry_ repeats the words by doing this:
+
+```
+    while (len(items) < len(sel)): 
+        items.extend(items)
+```
+
+This will not change the content of your clipboard data. the default value is ``false``
 
 `` history_enabled ``
+
+
 
 `` keep_selection ``
