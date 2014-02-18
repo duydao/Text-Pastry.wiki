@@ -47,7 +47,18 @@ This will not change the content of your clipboard data. The default value is ``
 
 `` history_enabled ``
 
-Enable the history 
+Enable the history. We can access the History by calling the Text Pastry Menu:
+
+<table>
+<tr>
+	<th>Shortcut</th>
+	<th>Action</th>
+</tr>
+<tr>
+	<td><strong>CMD + ALT + T</strong></td>
+	<td>Show Text Pastry Menu</td>
+</tr>
+</table>
 
 
 `` keep_selection ``
