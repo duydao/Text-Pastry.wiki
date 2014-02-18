@@ -42,10 +42,14 @@ if list of words is smaller then the number of selections, _Text Pastry_ repeats
         items.extend(items)
 ```
 
-This will not change the content of your clipboard data. the default value is ``false``
+This will not change the content of your clipboard data. The default value is ``false``
+
 
 `` history_enabled ``
 
+Enable the history 
 
 
 `` keep_selection ``
+
+Keep selection/cursor positions after a _Text Pastry_ operation.
