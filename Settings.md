@@ -1,4 +1,4 @@
-## Default settings ##
+## Default settings
 
 The default TextPastry.sublime-settings can be found in the package directory:
 
@@ -27,13 +27,13 @@ Please place the key/value pairs you want to override into your personal setting
 }
 ```
 
-## Settings - Description ##
+## Settings - Description
 
-``clipboard_strip_newline``
+### clipboard_strip_newline
 
 Removes whitespaces before insert, the default value is ``true``
 
-``repeat_words``
+### repeat_words
 
 if list of words is smaller then the number of selections, _Text Pastry_ repeats the words by doing this:
 
@@ -42,10 +42,13 @@ if list of words is smaller then the number of selections, _Text Pastry_ repeats
         items.extend(items)
 ```
 
-This will not change the content of your clipboard data. The default value is ``false``
+
+### repeat_clipboard
+
+has the same effect as ``repeat_words``, but is only used when pasing clipboard data. This will not change the content of your clipboard data. The default value is ``false``
 
 
-`` history_enabled ``
+### history_enabled
 
 Enable the history. We can access the History by calling the Text Pastry Menu:
 
@@ -63,6 +66,6 @@ Enable the history. We can access the History by calling the Text Pastry Menu:
 </table>
 
 
-`` keep_selection ``
+### keep_selection
 
 Keep selection/cursor positions after a _Text Pastry_ operation.
