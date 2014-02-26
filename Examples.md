@@ -67,7 +67,7 @@ Insert this into the input panel:
 
 ### Note ###
 
-If we copy following list, we will get the same result:
+This command will use [any whitespace] (http://docs.python.org/3/library/stdtypes.html#str.split) as delimiter. If we copy following list, we will get the same result:
 
 	INPUT
 	SELECT
