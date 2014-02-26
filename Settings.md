@@ -10,6 +10,7 @@ Settings files use **JSON** as format, the default settings file looks like this
 {
     "clipboard_strip_newline": true,
     "repeat_words": false,
+    "repeat_clipboard": false,
     "history_enabled": true,
     "keep_selection": false
 }
