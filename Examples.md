@@ -208,6 +208,8 @@ _Text Pastry_ supports the [Insert Nums](https://github.com/jbrooksuk/InsertNums
 
 	1 100 1
 
+The last argument (padding) is optional, negative values are supported.
+
 ### Text ###
 
 	var a = null;
