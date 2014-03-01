@@ -13,6 +13,8 @@ Settings files use **JSON** as format, the default settings file looks like this
     "repeat_clipboard": false,
     "history_enabled": true,
     "keep_selection": false
+    "history_max_entries": 100,
+    "repeat_preset": true
 }
 ```
 
@@ -70,3 +72,12 @@ Enable the history. We can access the History by calling the Text Pastry Menu:
 ### keep_selection
 
 Keep selection/cursor positions after a _Text Pastry_ operation.
+
+
+### history_max_entries
+
+Maximum History entries that will be kept. History entries are stored in ``Packages/User/TextPastryHistory.settings-sublime``, oldest entries will be purged if maximum was reached. You can clear the history by calling the _Text Pastry_ Menu or by deleting the File. The default value is ``100``.
+
+### repeat_preset
+
+repeats the entries of a preset list if you have more selections then entries in the list. Default value is ``true``.
