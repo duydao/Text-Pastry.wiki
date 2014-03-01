@@ -74,10 +74,12 @@ Enable the history. We can access the History by calling the Text Pastry Menu:
 Keep selection/cursor positions after a _Text Pastry_ operation.
 
 
-### history_max_entries (since 1.3.5)
+### history_max_entries
+_added in 1.3.5_
 
 Maximum History entries that will be kept. History entries are stored in ``Packages/User/TextPastryHistory.settings-sublime``, oldest entries will be purged if maximum was reached. You can clear the history by calling the _Text Pastry_ Menu or by deleting the File. The default value is ``100``.
 
-### repeat_preset (since 1.3.6)
+### repeat_preset
+_added in 1.3.6_
 
 repeats the entries of a preset list if you have more selections then entries in the list. Default value is ``true``.
