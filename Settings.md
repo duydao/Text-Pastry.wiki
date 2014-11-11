@@ -30,7 +30,7 @@ Please place the key/value pairs you want to override into your personal setting
 }
 ```
 
-## Settings - Description
+## Description
 
 ### clipboard_strip_newline
 
