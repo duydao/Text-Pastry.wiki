@@ -14,7 +14,9 @@
 * reduce / remove / subtract
 * filter
 
-## Modify Text with the [Case Conversion plugin](https://github.com/jdc0589/CaseConversion)
+## Modify Text
+Requires the <a href="https://github.com/jdc0589/CaseConversion" target="_blank">Case Conversion plugin</a> by jdc0589.
+
 * snake
 * camel
 * pascal
@@ -22,7 +24,8 @@
 * dash
 * cap / caps
 
-## Experimental (needs setup and further testing)
+## Shell
+Experimental, needs setup and further testing
 * node
 * pyhton
 * ruby
