@@ -1,4 +1,4 @@
-## The basics
+## The Basics
 * 1 1 0
 * words
 * range
@@ -7,14 +7,14 @@
 * pn
 * regex / r
 
-## Modify selections
+## Modify Selections
 * search
 * find
 * add
 * reduce / remove / subtract
 * filter
 
-## For those of us who use the "Convert Case"-Plugin
+## Modify Text with the [Case Conversion plugin](https://github.com/jdc0589/CaseConversion)
 * snake
 * camel
 * pascal
@@ -22,7 +22,7 @@
 * dash
 * cap / caps
 
-## Experimental, needs a setup and further testing
+## Experimental (needs setup and further testing)
 * node
 * pyhton
 * ruby
