@@ -14,6 +14,12 @@
 * reduce / remove / subtract
 * filter
 
+## Default Presets
+* days
+* months
+* letters
+* greek
+
 ## Modify Text
 Requires the <a href="https://github.com/jdc0589/CaseConversion" target="_blank">Case Conversion plugin</a> by jdc0589.
 
@@ -29,3 +35,5 @@ Experimental, needs setup and further testing
 * node
 * pyhton
 * ruby
+
+
