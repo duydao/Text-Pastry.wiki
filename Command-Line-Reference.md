@@ -1,6 +1,4 @@
-# Command Line Reference
-
-## basic stuff
+### basic stuff
 * 1 1 0
 * words
 * range
@@ -9,7 +7,7 @@
 * pn
 * regex / r
 
-## for those who use the "Convert Case"-Plugin
+### for those who use the "Convert Case"-Plugin
 * snake
 * camel
 * pascal
@@ -17,12 +15,12 @@
 * dash
 * cap / caps
 
-## experimental, needs a setup and further testing
+### experimental, needs a setup and further testing
 * node
 * pyhton
 * ruby
 
-## having fun with selections
+### having fun with selections
 * search
 * find
 * add
