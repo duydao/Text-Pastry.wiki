@@ -4,5 +4,5 @@ Ever wanted to paste five lines, a bunch of numbers or some words into five othe
 
 ## Table of contents ##
 1. [Examples](https://github.com/duydao/Text-Pastry/wiki/Examples)
-2. [Command Reference](https://github.com/duydao/Text-Pastry/wiki/CommandReference)
+2. [Command-Line Reference](https://github.com/duydao/Text-Pastry/wiki/Command-Line-Reference)
 3. [Settings](https://github.com/duydao/Text-Pastry/wiki/Settings)
