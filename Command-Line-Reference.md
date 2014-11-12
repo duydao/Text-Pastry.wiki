@@ -3,11 +3,11 @@ Comamnd|Arguments|Example|Result
 **N** _M_ _P_|**N**: Start number (**required**)<br/>_M_: Increment by this number (_optional_, default: *1*))<br/>_P_: Number of left-padding zeroes (_optional_, default: **0**)|1 1 0|1\|<br />2\|<br />3\|
 words **WRD**... |**WRD**: an alphanumeric word.|words lorem ipsum dolor|lorem\|<br/>ipsum\|<br/>dolor\|
 range **START** **END** |**START**: the start number<br/>**END**: the end number|range 5 7|5\|<br/>6\|<br/>7\|<br/>5\|<br/>6\|<br/>7\|
-uuid \| UUID ||uuid<br/>UUID|bdaf6339-9f2b-41bf-8cc8-b5566e3236c9<br/>B92B7805-3CF5-4F10-96E3-1979BBC4E0C1|
-
-
-
-
+uuid||uuid|bdaf6339-9f2b-41bf-8cc8-b5566e3236c9|
+UUID||UUID|DB01499E-F2B4-4926-8C14-7BB97A1F3D81|
+p _SEP_|_SEP_: separator (_optional_, default: **any whitespace**)|p|lorem\|ipsum\|dolor\|
+pn|Same as **p**, but uses newline as separator|pn|lorem\|ipsum\|dolor\|
+regex **REGEX**|**REGEX**: a regular expression|regex [\W]|(**Note**: if content of clipboard was: this.is#a-test)<hr/>this\|<br/>is\|<br/>a\|<br/>
 
 
 ## The Basics
