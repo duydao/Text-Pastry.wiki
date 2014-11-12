@@ -9,16 +9,6 @@ p _SEP_|_SEP_: separator (_optional_, default: **any whitespace**)|p|lorem\|<br/
 pn|Same as **p**, but uses newline as separator|pn|lorem\|<br/>ipsum\|<br/>dolor\|
 regex **REGEX**|**REGEX**: a regular expression|regex [\W]|(**Note**: if content of clipboard was: this.is#a-test)<hr/>this\|<br/>is\|<br/>a\|<br/>
 
-
-## The Basics
-* 1 1 0
-* words
-* range
-* uuid
-* p
-* pn
-* regex / r
-
 ## Modify Selections
 * search
 * find
