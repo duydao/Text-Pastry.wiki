@@ -1,3 +1,15 @@
+Comamnd|Arguments|Example|Result
+--- | --- | --- | --- | ---
+**N** _M_ _P_|**N**: Start number (**required**)<br/>_M_: Increment by this number (_optional_, default: *1*))<br/>_P_: Number of left-padding zeroes (_optional_, default: **0**)|1 1 0|1\|<br />2\|<br />3\|
+words **WRD**... |**WRD**: an alphanumeric word.|words lorem ipsum dolor|lorem\|<br/>ipsum\|<br/>dolor\|
+range **START** **END** |**START**: the start number<br/>**END**: the end number|range 5 7|5\|<br/>6\|<br/>7\|<br/>5\|<br/>6\|<br/>7\|
+uuid \| UUID ||uuid<br/>UUID|bdaf6339-9f2b-41bf-8cc8-b5566e3236c9<br/>B92B7805-3CF5-4F10-96E3-1979BBC4E0C1|
+
+
+
+
+
+
 ## The Basics
 * 1 1 0
 * words
