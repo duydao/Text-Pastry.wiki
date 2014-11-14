@@ -11,13 +11,13 @@ regex **REGEX**|**REGEX**: a regular expression|regex [\W]|(**Note**: if content
 
 ## Modify Selection
 
-Command|Arguments|Example|Result
+Command|Alias|Description
 --- | --- | --- | --- | ---
-search **regex**|**regex**: a regular expression|search \w
-add **regex**|**regex**: a regular expression|search \w
-remove **regex**|**regex**: a regular expression|search \w
-split **regex**|**regex**: a regular expression|search \w
-filter **regex**|**regex**: a regular expression|search \w
+find **REGEX**|Creates new selection|
+add **REGEX**|Add to current selection|
+remove **REGEX**|Remove from current selection|
+split REGEX|Split selection. If **regex** is empty, filter by non-word characters (\\W)|
+filter **REGEX**|Find in current selection, remove everything that doesn't match|
 
 ## Default Presets
 ```json
