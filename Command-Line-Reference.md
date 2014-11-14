@@ -11,7 +11,7 @@ regex **REGEX**|**REGEX**: a regular expression|regex [\W]|(**Note**: if content
 
 ## Modify Selection
 
-Command|Description
+Selection Command|Description
 --- | ---
 find **REGEX**|Creates new selection
 add **REGEX**|Add to current selection
