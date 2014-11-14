@@ -1,4 +1,4 @@
-Comamnd|Arguments|Example|Result
+Command|Arguments|Example|Result
 --- | --- | --- | --- | ---
 **N** _M_ _P_|**N**: Start number (**required**)<br/>_M_: Increment by this number (_optional_, default: *1*))<br/>_P_: Number of left-padding zeroes (_optional_, default: **0**)|1 1 0|1\|<br />2\|<br />3\|
 words **WRD**... |**WRD**: an alphanumeric word.|words lorem ipsum dolor|lorem\|<br/>ipsum\|<br/>dolor\|
@@ -9,12 +9,15 @@ p _SEP_|_SEP_: separator (_optional_, default: **any whitespace**)|p|lorem\|<br/
 pn|Same as **p**, but uses newline as separator|pn|lorem\|<br/>ipsum\|<br/>dolor\|
 regex **REGEX**|**REGEX**: a regular expression|regex [\W]|(**Note**: if content of clipboard was: this.is#a-test)<hr/>this\|<br/>is\|<br/>a\|<br/>
 
-## Modify Selections
-* search
-* find
-* add
-* reduce / remove / subtract
-* filter
+## Modify Selection
+
+Command|Arguments|Example|Result
+--- | --- | --- | --- | ---
+search **regex**|**regex**: a regular expression|search \w
+add **regex**|**regex**: a regular expression|search \w
+remove **regex**|**regex**: a regular expression|search \w
+split **regex**|**regex**: a regular expression|search \w
+filter **regex**|**regex**: a regular expression|search \w
 
 ## Default Presets
 ```json
