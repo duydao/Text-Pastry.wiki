@@ -16,7 +16,7 @@ Selection Command|Description
 find **REGEX**|Creates new selection
 add **REGEX**|Add to current selection
 remove **REGEX**|Remove from current selection
-split _REGEX_|Split selection. If **regex** is empty, filter by non-word characters (\\W)
+split _REGEX_|Split selection. If _REGEX_ is empty, filter by non-word characters (\\W)
 filter **REGEX**|Find in current selection, remove everything that doesn't match
 
 ## Default Presets
