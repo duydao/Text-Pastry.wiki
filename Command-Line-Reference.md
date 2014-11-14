@@ -19,17 +19,16 @@ remove **REGEX**|Remove **REGEX** from current selection.
 split _REGEX_|Split selection. If _REGEX_ is empty, filter by non-word characters (\\W)
 filter **REGEX**|Find in current selection, remove everything that doesn't match **REGEX**
 
-## Default Presets
-```json
-{
-    "presets": {
-        "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
-        "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
-        "letters": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"],
-        "greek": ["Alpha", "Beta", "Gamma", "Delta", "Epsilon", "Zeta", "Eta", "Theta", "Iota", "Kappa", "Lambda", "Mu", "Nu", "Xi", "Omicron", "Pi", "Rho", "Sigma", "Tau", "Upsilon", "Phi", "Chi", "Psi", "Omega"]
-    }
-}
-```
+## Presets
+The default presets can be found [here](https://github.com/duydao/Text-Pastry/blob/master/config/TextPastryPresets.json).
+
+Command | Example | Result
+--- | --- | ---
+days | days Tue-Thu | Tue\|<br/>Wed\|<br/>Thu\|
+months | months | January\|<br/>Februaray\|<br/>March\|
+letters | letters 3-5 | c\|<br/>d\|<br/>e\|<br/>
+greek | greek Alpha-Beta | Alpha\|<br/>Beta\|<br/>Alpha\|
+
 ## Modify Text
 Requires the <a href="https://github.com/jdc0589/CaseConversion" target="_blank">Case Conversion plugin</a> by jdc0589.
 
