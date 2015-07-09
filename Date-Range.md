@@ -1,5 +1,7 @@
 With this command, we can generate a bunch of dates per selection, each selection will add one day/week/month/year to the current date.
 
+To generate dates without multiple selections, we can add the [x-arg option](#x-arg)
+
 ## Commands ##
 <table>
 <tr><th>Command</th><th>Alias</th><th>Action</th></tr>
@@ -166,6 +168,8 @@ Result:
 11.04.2015
 ```
 ---
+
+### x-arg ###
 
 The date range command supports the newly introduced x-arg! Lets create 30 dates:
 
