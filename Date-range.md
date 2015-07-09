@@ -1,0 +1,132 @@
+## Commands ##
+<table>
+<tr><th>Command</th><th>Alias</th><th>Action</th></tr>
+<tr><td>days</td><td>day</td><td>add one day per selection</td></tr>
+<tr><td>weeks</td><td>week</td><td>add one week per selection</td></tr>
+<tr><td>months</td><td>month</td><td>add a month per selection</td></tr>
+<tr><td>end-of-month</td><td>eom, last-day-of-month, ldom</td><td>last date of month per selection</td></tr>
+<tr><td>years</td><td>year</td><td>add one year per selection</td></tr>
+</table>
+
+## Options ##
+
+<table>
+<tr><th>Option</th><th>Alias</th><th>Description</th></tr>
+<tr><td><strong>START_DATE</strong></td><td></td><td>used as start date for our date ranges</td></tr>
+<tr><td>x10</td><td></td><td>generate 10 dates. Can be any positive number</td></tr>
+</table>
+
+
+## date range commands ##
+
+Command:
+
+```
+days x5
+```
+
+Result:
+
+```
+14.12.2014
+15.12.2014
+16.12.2014
+17.12.2014
+18.12.2014
+```
+
+Command:
+
+```
+weeks
+```
+
+Result:
+
+```
+14.12.2014
+21.12.2014
+28.12.2014
+04.01.2015
+11.01.2015
+```
+
+Command:
+
+```
+months
+```
+
+Result:
+
+```
+14.12.2014
+14.01.2015
+14.02.2015
+14.03.2015
+14.04.2015
+```
+
+Command:
+
+```
+end-of-month
+```
+
+Result:
+
+```
+31.12.2014
+31.01.2015
+28.02.2015
+31.03.2015
+30.04.2015
+```
+
+Command:
+
+```
+years
+```
+
+Result:
+
+```
+14.12.2014
+14.12.2015
+14.12.2016
+14.12.2017
+14.12.2018
+```
+
+We can add a start date to date range commands:
+
+```
+weeks 14.03.2015
+```
+
+Result:
+
+```
+14.03.2015
+21.03.2015
+28.03.2015
+04.04.2015
+11.04.2015
+```
+
+The date range command supports the newly introduced x-arg! Lets create 30 dates:
+
+```
+days x30
+```
+
+```
+14.12.2014
+15.12.2014
+16.12.2014
+...
+10.01.2015
+11.01.2015
+12.01.2015
+```
