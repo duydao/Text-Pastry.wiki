@@ -1,6 +1,6 @@
 I've added four commands to create, add and modify the current selection:
 
-### Commands ###
+## Commands ##
 <table>
 <tr><th>Command</th><th>Alias</th><th>Action</th></tr>
 <tr><td>find</td><td>search</td><td>Create new selections</td></tr>
@@ -9,14 +9,14 @@ I've added four commands to create, add and modify the current selection:
 <tr><td>filter</td><td>&nbsp;</td><td>search in selection</td></tr>
 </table>
 
-### Optional Arguments ###
+## Optional Arguments ##
 
 <table>
 <tr><th>Option</th><th>Alias</th><th>Description</th></tr>
 <tr><td>--cs</td><td>--cc</td><td>Case-sensitive search</td></tr>
 </table>
 
-#### find ####
+## find ##
 
 Clears the current selection, looks for the search term and marks them as new selections. The special thing about this command is how regex groups are handled: if the search term contains a regex-group, the group will be used for selection. As a nice side effect, this will give us the option to **place the cursor anywhere we want to**.
 
@@ -31,17 +31,13 @@ In this example, we will place the cursor at the beginning of the value, without
 
 As we can see, we are now able to place the cursor anywhere we want aswell as creating multiple selections with one regex.
 
-If we want a case-sensitive selection, we can add --cs as argument:
-
-``find --cs name="().*?"`` -> name="<b>|</b><i>this value is not selected</i>"
-
-#### add ####
+## add ##
 
 Adds the matches to the current selection. This example will add all words to the current selection.
 
     add \w+
 
-#### remove ####
+## remove ##
 
 Removes the matches form the current selection. This example will remove all non-words from the current selection:
 
@@ -56,6 +52,7 @@ remove leading | Removes leading spaces.
 remove trailing | Removes trailing spaces.
 remove space | Removes empty lines, leading spaces and trailing spaces.
 
+
 #### filter ####
 
 The filter command acts as "find in selection". Only matched terms in the curren selection will be selected afterwards.
@@ -63,3 +60,10 @@ The filter command acts as "find in selection". Only matched terms in the curren
 This example will only keep selections inside of parentheses:
 
     filter \((.*?)\) 
+
+
+## Case-sensitive search ##
+
+If we want a case-sensitive selection, we can add --cs as argument:
+
+``find --cs True`` will find True but ignores true and TRUE
