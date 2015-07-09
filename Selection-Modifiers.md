@@ -1,11 +1,19 @@
 I've added four commands to create, add and modify the current selection:
 
+### Commands ###
 <table>
 <tr><th>Command</th><th>Alias</th><th>Action</th></tr>
 <tr><td>find</td><td>search</td><td>Create new selections</td></tr>
 <tr><td>add</td><td>&nbsp;</td><td>Add to the current selection</td></tr>
 <tr><td>remove</td><td>reduce, subtract</td><td>Remove from the current selections</td></tr>
 <tr><td>filter</td><td>&nbsp;</td><td>search in selection</td></tr>
+</table>
+
+### Optional Arguments ###
+
+<table>
+<tr><th>Option</th><th>Alias</th><th>Description</th></tr>
+<tr><td>--cs</td><td>--cc</td><td>Case-sensitive search</td></tr>
 </table>
 
 #### find ####
