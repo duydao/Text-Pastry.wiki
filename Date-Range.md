@@ -1,6 +1,6 @@
 With this command, we can generate a bunch of dates per selection, each selection will add one day/week/month/year to the current date.
 
-To generate dates without multiple selections, we can add the [x-arg option](#x-arg)
+To generate dates without multiple selections, we can add the [x-arg option](#x-arg).
 
 ## Commands ##
 <table>
