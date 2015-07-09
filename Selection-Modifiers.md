@@ -23,6 +23,10 @@ In this example, we will place the cursor at the beginning of the value, without
 
 As we can see, we are now able to place the cursor anywhere we want aswell as creating multiple selections with one regex.
 
+If we want a case-sensitive selection, we can add --cs as argument:
+
+``find --cs name="().*?"`` -> name="<b>|</b><i>this value is not selected</i>"
+
 #### add ####
 
 Adds the matches to the current selection. This example will add all words to the current selection.
