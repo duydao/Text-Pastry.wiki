@@ -1,4 +1,4 @@
-We can support additional commands by adding them to the text pastry settings file:
+We can support additional commands by adding them to the TextPastry.sublime-settings file in the Users folder of the Sublime Text installation:
 
     "commands": [
         {"match": "^focus$", "command": "text_pastry_focus"}
