@@ -12,7 +12,7 @@
 
 <table>
 <tr><th>Option</th><th>Alias</th><th>Description</th></tr>
-<tr><td><strong>START_DATE</strong></td><td></td><td>used as start date for our date ranges</td></tr>
+<tr><td>START_DATE</td><td></td><td>used as start date for our date ranges. If not given, the current date will be used instead</td></tr>
 <tr><td>x10</td><td></td><td>generate 10 dates. Can be any positive number</td></tr>
 </table>
 
