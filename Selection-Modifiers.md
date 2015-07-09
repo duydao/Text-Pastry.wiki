@@ -9,7 +9,7 @@ I've added four commands to create, add and modify the current selection:
 <tr><td>filter</td><td>&nbsp;</td><td>search in selection</td></tr>
 </table>
 
-## Optional Arguments ##
+## Options ##
 
 <table>
 <tr><th>Option</th><th>Alias</th><th>Description</th></tr>
