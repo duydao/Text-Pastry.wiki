@@ -3,3 +3,5 @@ We can support additional commands by adding them to the TextPastry.sublime-sett
     "commands": [
         {"match": "^focus$", "command": "text_pastry_focus"}
     ]
+
+[More information about settings](https://github.com/duydao/Text-Pastry/wiki/Settings)
