@@ -21,6 +21,26 @@
 <tr><td>x10</td><td></td><td>generate 10 dates. Can be any positive number</td></tr>
 </table>
 
+## Settings ##
+
+```
+"parse_date_formats": [
+    "%d.%m.%Y"
+],
+```
+
+parse_date_formats is used to parse the date from the _Text Pastry_ command line. For supported date formats, please check out http://strftime.org/
+
+```
+"date_format": "%d.%m.%Y",
+```
+
+used to generate the date range. For supported date formats, please check out http://strftime.org/. For our convenience, we can set the date format-setting by calling the date-format command:
+
+```
+date-format %Y-%m-%d
+```
+
 
 ## Examples ##
 
