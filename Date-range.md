@@ -17,7 +17,7 @@
 </table>
 
 
-## date range commands ##
+## Examples ##
 
 Command:
 
