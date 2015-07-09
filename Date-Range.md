@@ -1,7 +1,4 @@
-- We can generate a bunch of dates per selection, each selection will add one day/week/month/year to the current date.
-- Optionally, we can add a custom start date
-- If we don't want to use multiple selections, we can generate a bunch of numbers by using the x10 option.
-
+With this command, we can generate a bunch of dates per selection, each selection will add one day/week/month/year to the current date.
 
 ## Commands ##
 <table>
