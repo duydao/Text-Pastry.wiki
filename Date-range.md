@@ -34,6 +34,8 @@ Result:
 17.12.2014
 18.12.2014
 ```
+---
+
 
 Command:
 
@@ -50,6 +52,8 @@ Result:
 04.01.2015
 11.01.2015
 ```
+---
+
 
 Command:
 
@@ -66,9 +70,10 @@ Result:
 14.03.2015
 14.04.2015
 ```
+---
+
 
 Command:
-
 ```
 end-of-month
 ```
@@ -82,9 +87,10 @@ Result:
 31.03.2015
 30.04.2015
 ```
+---
+
 
 Command:
-
 ```
 years
 ```
@@ -98,6 +104,7 @@ Result:
 14.12.2017
 14.12.2018
 ```
+---
 
 We can add a start date to date range commands:
 
@@ -114,6 +121,7 @@ Result:
 04.04.2015
 11.04.2015
 ```
+---
 
 The date range command supports the newly introduced x-arg! Lets create 30 dates:
 
