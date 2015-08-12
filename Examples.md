@@ -230,7 +230,7 @@ _Text Pastry_ supports the [Insert Nums](https://github.com/jbrooksuk/InsertNums
 
 ## Insert Nums Syntax - Example 2 ##
 
-	1 1 3
+	5 5 3
 
 ### Text ###
 
@@ -243,9 +243,9 @@ _Text Pastry_ supports the [Insert Nums](https://github.com/jbrooksuk/InsertNums
 	
 ### Result ###
 
-	var a = 001;
-	var b = 002;
-	var c = 003;
-	var d = 004;
-	var e = 005;
-	var f = 006;
+        var a = 005;
+        var b = 010;
+        var c = 015;
+        var d = 020;
+        var e = 025;
+        var f = 030;
