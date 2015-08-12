@@ -243,9 +243,9 @@ _Text Pastry_ supports the [Insert Nums](https://github.com/jbrooksuk/InsertNums
 	
 ### Result ###
 
-        var a = 005;
-        var b = 010;
-        var c = 015;
-        var d = 020;
-        var e = 025;
-        var f = 030;
+	var a = 005;
+	var b = 010;
+	var c = 015;
+	var d = 020;
+	var e = 025;
+	var f = 030;
