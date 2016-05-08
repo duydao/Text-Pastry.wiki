@@ -1,5 +1,3 @@
-# Number Range
-
 The ```range``` command can help us to generate number ranges.
 
 ## Syntax
