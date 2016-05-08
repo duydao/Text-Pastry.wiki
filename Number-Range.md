@@ -2,7 +2,7 @@ The ```range``` command can help us to generate number ranges.
 
 ## Syntax
 
-```range``` **START** _END_ _STEP_
+```range``` **START** _END_ _STEP_ _PADDING_
 
 ## Arguments
 
