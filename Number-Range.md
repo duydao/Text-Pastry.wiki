@@ -65,3 +65,19 @@ We will get this result:
 61
 62
 ```
+
+## Padding and step size
+
+The third argument defines the step size. Leading zeroes can be applied to the numbers as well:
+
+```
+range 90 100 5 3
+```
+
+will produce this list:
+
+```
+090
+095
+100
+```
