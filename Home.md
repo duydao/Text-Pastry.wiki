@@ -5,7 +5,8 @@ Ever wanted to paste five lines, a bunch of numbers or some words into five othe
 ## Table of contents ##
 1. [Examples](https://github.com/duydao/Text-Pastry/wiki/Examples)
 2. [Command-Line Reference](https://github.com/duydao/Text-Pastry/wiki/Command-Line-Reference)
-3. [Selection Modifiers](https://github.com/duydao/Text-Pastry/wiki/Selection-Modifiers)
+3. [Number Range](https://github.com/duydao/Text-Pastry/wiki/Number-Range)
 4. [Date Range](https://github.com/duydao/Text-Pastry/wiki/Date-Range)
-5. [Adding Commands](https://github.com/duydao/Text-Pastry/wiki/Adding-Commands)
-6. [Settings](https://github.com/duydao/Text-Pastry/wiki/Settings)
+5. [Selection Modifiers](https://github.com/duydao/Text-Pastry/wiki/Selection-Modifiers)
+6. [Adding Commands](https://github.com/duydao/Text-Pastry/wiki/Adding-Commands)
+7. [Settings](https://github.com/duydao/Text-Pastry/wiki/Settings)
