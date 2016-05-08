@@ -9,6 +9,7 @@ The ```range``` command can help us to generate number ranges.
 - ```START``` (required) the starting number for this number range
 - ```END``` (optional) the last number of this number range. This value will be included in the list.
 - ```STEP``` (optional) the value to add to ``START`` for each selection. The default is 1.
+- ```PADDING``` (optional) the padding of the number. Leading zeroes will be added if the number of digits are smaller then this value. The default is 1.
 
 All arguments can be negative as well.
 
