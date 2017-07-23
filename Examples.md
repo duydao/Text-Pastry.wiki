@@ -33,7 +33,7 @@ Enter a list of words, separated by one space, into the command line:
 	var e = document.getElementsByTagName('P');
 	var f = document.getElementsByTagName('A');
 
-##Using the Clipboard##
+## Using the Clipboard ##
 
 The same as above, but this time we copy the list of words into our clipboard:
 
@@ -67,7 +67,7 @@ Insert this into the input panel:
 
 ### Note ###
 
-This command will use [any whitespace] (http://docs.python.org/3/library/stdtypes.html#str.split) as delimiter. If we copy following list, we will get the same result:
+This command will use [any whitespace](http://docs.python.org/3/library/stdtypes.html#str.split) as delimiter. If we copy following list, we will get the same result:
 
 	INPUT
 	SELECT
