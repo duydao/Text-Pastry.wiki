@@ -45,7 +45,7 @@ Requires the <a href="https://github.com/jdc0589/CaseConversion" target="_blank"
 ## Shell
 Experimental, needs setup and further testing
 * node
-* pyhton
+* python
 * ruby
 
 
