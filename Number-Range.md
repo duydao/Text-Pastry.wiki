@@ -81,3 +81,22 @@ will produce this list:
 095
 100
 ```
+
+## Repeating numbers
+
+If you need to repeat numbers a certain number of times, you can append `each=X` to the end of the command. For example:
+
+```
+range 1 3 each=2
+```
+
+will produce:
+
+```
+1
+1
+2
+2
+3
+3
+```
